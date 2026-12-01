@@ -1,0 +1,8 @@
+{
+  "name": "FakeMessage",
+  "description": "Insert client-side fake messages and call logs for pranks, mockups and screenshots. Only you can see them.",
+  "authors": [{ "name": "FakeMessage port" }],
+  "main": "index.js",
+  "hash": "8f8fb55df83ea1281589048ed889bf3dd5657f88ff0fe2657b612db134c446fe",
+  "vendetta": { "icon": "ic_message_edit" }
+}
